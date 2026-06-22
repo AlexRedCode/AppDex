@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "718155404944",
+    "firebase_url": "https://appdex-859ac-default-rtdb.firebaseio.com",
+    "project_id": "appdex-859ac",
+    "storage_bucket": "appdex-859ac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:718155404944:android:5dd5830d8c3252bd18ea15",
+        "android_client_info": {
+          "package_name": "com.example.appdex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUiowEF8b2gaaQO1uMvOCTDebuB1r-A1Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
