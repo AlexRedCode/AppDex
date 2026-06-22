@@ -14,6 +14,7 @@ El proyecto fue creado como proyecto escolar para la asignatura de desarrollo m�
 ## Créditos y Atribuciones
 
 Este proyecto ha sido posible gracias a los siguientes recursos de la comunidad:
+* **Desarrollado por:** Alex Redondo
 * **Datos de Pokémon:** Información consumida a través de la API pública [PokeAPI](https://pokeapi.co/).
 * **Sprites e Imágenes:** Imágenes de los Pokémon obtenidas del repositorio oficial de sprites de PokeAPI. La propiedad intelectual de estas pertenece a Nintendo, GameFreak y ThePokemonCompany
 * **Librerías de Terceros:** * [Glide](https://github.com/bumptech/glide) para la carga y caché eficiente de imágenes.
