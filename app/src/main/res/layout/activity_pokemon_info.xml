@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/Fondo_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <ImageButton
+            android:id="@+id/favButton"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_marginStart="250dp"
+            android:layout_marginBottom="10dp"
+            android:background="@android:color/transparent"
+
+            android:foreground="@drawable/rounded_border"
+
+            android:padding="10dp"
+
+            android:scaleType="fitCenter"
+            app:srcCompat="@drawable/favoff" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Caja"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="?attr/colorSurface"
+            app:cardCornerRadius="32dp"
+            app:cardElevation="8dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp">
+
+                <TextView
+                    android:id="@+id/bgId"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginTop="-10dp"
+                    android:alpha="0.06"
+                    android:text="#0001"
+                    android:textSize="72sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/imgPokemonInfo"
+                    android:layout_width="220dp"
+                    android:layout_height="220dp"
+                    android:layout_centerHorizontal="true"
+                    android:contentDescription="@string/app_name"
+                    android:elevation="6dp" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/imgPokemonInfo"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingTop="12dp">
+
+                    <TextView
+                        android:id="@+id/pokemonName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-black"
+                        android:text="Nombre"
+                        android:textSize="32sp" />
+
+                    <TextView
+                        android:id="@+id/pokemonId"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:alpha="0.6"
+                        android:text="#0001"
+                        android:textSize="16sp" />
+
+                    <com.google.android.material.chip.ChipGroup
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        app:chipSpacingHorizontal="8dp">
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/PokemonTipo1"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tipo 1"
+                            android:textColor="@android:color/white"
+                            app:chipCornerRadius="14dp" />
+
+                        <com.google.android.material.chip.Chip
+                            android:id="@+id/PokemonTipo2"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tipo 2"
+                            android:textColor="@android:color/white"
+                            app:chipCornerRadius="14dp" />
+                    </com.google.android.material.chip.ChipGroup>
+
+                </LinearLayout>
+
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= INFO GENERAL ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/informacion"
+            android:textSize="18sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Caja"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:id="@+id/txtGen"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtJuego"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtEspecie"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtAltura"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtPeso"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtGenero"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+                <TextView
+                    android:id="@+id/txtCaptura"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+        <!-- ================= Stats ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/estadisticas_base"
+            android:textSize="18sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Caja"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#2C2C2C"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                style="@style/Caja"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="HP" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="Atk" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="Def" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="Atk.Sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="Def.Sp" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingVertical="4dp"
+                        android:text="Vel" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <ProgressBar
+                        android:id="@+id/PBhp"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+
+                    <ProgressBar
+                        android:id="@+id/PBatk"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+
+                    <ProgressBar
+                        android:id="@+id/PBdef"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+
+                    <ProgressBar
+                        android:id="@+id/PBatksp"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+
+                    <ProgressBar
+                        android:id="@+id/PBdefsp"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+
+                    <ProgressBar
+                        android:id="@+id/PBvel"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:foregroundGravity="center_vertical|clip_horizontal"
+                        android:max="255"
+                        android:progress="100"
+                        android:progressTint="@color/Bug" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/txtHp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+
+                    <TextView
+                        android:id="@+id/txtAtk"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+
+                    <TextView
+                        android:id="@+id/txtDef"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+
+                    <TextView
+                        android:id="@+id/txtAtkSp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+
+                    <TextView
+                        android:id="@+id/txtDefSp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+
+                    <TextView
+                        android:id="@+id/txtSpd"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="end"
+                        android:paddingVertical="4dp"
+                        android:text="0" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <!-- ================= SHINY ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/forma_shiny"
+            android:textSize="18sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="12dp"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp">
+
+            <ImageView
+                android:id="@+id/imgShiny"
+                android:layout_width="180dp"
+                android:layout_height="180dp"
+                android:padding="16dp" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ================= DEBILIDADES ================= -->
+        <TextView
+            android:id="@+id/txtDebilidades"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/debilidades"
+            android:textSize="18sp" />
+
+        <include layout="@layout/tabla_debilidades" />
+
+        <!-- ================= EVOS ================= -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/cadena_evolutiva"
+            android:textSize="18sp" />
+
+        <ListView
+            android:id="@+id/listEvos"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:clickable="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="8dp"
+            android:focusable="false"
+            android:nestedScrollingEnabled="true"
+            tools:listitem="@layout/item_evo" />
+
+        <!-- ================= FORMAS ================= -->
+        <TextView
+            android:id="@+id/txtFormas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/formas_alternativas"
+            android:textSize="18sp" />
+
+        <ListView
+            android:id="@+id/listFormas"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="20dp"
+            android:clickable="false"
+            android:divider="@android:color/transparent"
+            android:dividerHeight="8dp"
+            android:focusable="false"
+            android:nestedScrollingEnabled="true"
+            tools:listitem="@layout/pokemon_forms" />
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

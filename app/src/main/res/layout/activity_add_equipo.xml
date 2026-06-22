@@ -1,0 +1,73 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/txtNombreEquipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/nombre_del_equipo"/>
+
+    <GridLayout
+        android:id="@+id/gridPokemons"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        style="@style/Caja"
+        android:columnCount="3"
+        android:rowCount="2"
+        android:padding="8dp"
+
+        android:useDefaultMargins="true"
+        android:alignmentMode="alignMargins"
+        android:gravity="center">
+
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slotAdd1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+
+    </GridLayout>
+
+    <Button
+        android:id="@+id/btnGuardarEquipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/guardar_equipo" />
+
+</LinearLayout>

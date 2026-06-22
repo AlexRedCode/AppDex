@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="Fire">#E88717</color>
+    <color name="Water">#1798E8</color>
+    <color name="Grass">#12B515</color>
+    <color name="Normal">#C8CCC8</color>
+    <color name="Electric">#B1B802</color>
+    <color name="Ice">#1FE9F0</color>
+    <color name="Fighting">#F01F3E</color>
+    <color name="Poison">#AE1FF0</color>
+    <color name="Ground">#5E3125</color>
+    <color name="Flying">#93A5BA</color>
+    <color name="Psychic">#DB14A6</color>
+    <color name="Bug">#A7C230</color>
+    <color name="Rock">#C2AF76</color>
+    <color name="Ghost">#280430</color>
+    <color name="Dragon">#0D05A1</color>
+    <color name="Dark">#2E2E2E</color>
+    <color name="Steel">#595959</color>
+    <color name="Fairy">#f2AEF1</color>
+
+    <!-- FIRE -->
+    <color name="FireSoft">#F6D2A8</color>
+
+    <!-- WATER -->
+    <color name="WaterSoft">#CFEAFA</color>
+
+    <!-- GRASS -->
+    <color name="GrassSoft">#CFF1D0</color>
+
+    <!-- NORMAL -->
+    <color name="NormalSoft">#F0F2F0</color>
+
+    <!-- ELECTRIC -->
+    <color name="ElectricSoft">#F4F6C2</color>
+
+    <!-- ICE -->
+    <color name="IceSoft">#D8FBFD</color>
+
+    <!-- FIGHTING -->
+    <color name="FightingSoft">#F7C6CF</color>
+
+    <!-- POISON -->
+    <color name="PoisonSoft">#E7C6F7</color>
+
+    <!-- GROUND -->
+    <color name="GroundSoft">#E3D1CC</color>
+
+    <!-- FLYING -->
+    <color name="FlyingSoft">#E4EBF2</color>
+
+    <!-- PSYCHIC -->
+    <color name="PsychicSoft">#F6C3E6</color>
+
+    <!-- BUG -->
+    <color name="BugSoft">#E9F1C7</color>
+
+    <!-- ROCK -->
+    <color name="RockSoft">#EFE6C9</color>
+
+    <!-- GHOST -->
+    <color name="GhostSoft">#D6C8DB</color>
+
+    <!-- DRAGON -->
+    <color name="DragonSoft">#CFCDF2</color>
+
+    <!-- DARK -->
+    <color name="DarkSoft">#D6D6D6</color>
+
+    <!-- STEEL -->
+    <color name="SteelSoft">#DCDCDC</color>
+
+    <!-- FAIRY -->
+    <color name="FairySoft">#FBE1FA</color>
+</resources>

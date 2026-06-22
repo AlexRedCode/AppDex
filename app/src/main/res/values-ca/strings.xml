@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tipos_array">
+        <item>Tots</item>
+        <item>Normal</item>
+        <item>Volador</item>
+        <item>Lluita</item>
+        <item>Planta</item>
+        <item>Aigua</item>
+        <item>Foc</item>
+        <item>Roca</item>
+        <item>Terra</item>
+        <item>Sinistre</item>
+        <item>Fantasma</item>
+        <item>Dragó</item>
+        <item>Psíquic</item>
+        <item>Insecte</item>
+        <item>Gel</item>
+        <item>Eléctric</item>
+        <item>Verí</item>
+        <item>Acer</item>
+        <item>Fada</item>
+    </string-array>
+    <string name="app_name">AppDex</string>
+    <string name="pokedex_completa">Pokédex Complerta</string>
+    <string name="ERR_EquipoSinNombre">L\'equip necessita un nom</string>
+    <string name="ERR_TituloExistente">Ja existeix un equip amb aquest nom</string>
+    <string name="MSG_EquipoGuardado">"Equip guardat: "</string>
+    <string name="GeneracionTxt">"Generació: "</string>
+    <string name="ReleaseTxt">"Primera aparició: "</string>
+    <string name="AlturaTxt">"Alçada: "</string>
+    <string name="PesoTxt">"Pes: "</string>
+    <string name="GeneroTxt">"Genere: "</string>
+    <string name="RatingTxt">"Rang de captura: "</string>
+    <string name="ERR_SinPokemons">No s\'han trobat Pokemons</string>
+    <string name="EquiposTxt">EQUIPS</string>
+    <string name="usuario">Nom Usuari</string>
+    <string name="MSG_UsuarioGuardado">Usuari guardat</string>
+    <string name="ImagenUsuario">Imatge Usuari</string>
+    <string name="txtSonido">Só</string>
+    <string name="txtVictorias">Victòries</string>
+    <string name="txtDerrotas">Derrotes</string>
+    <string name="CambiarTema">Canviar Tema</string>
+    <string name="x4">X4</string>
+    <string name="x2">X2</string>
+    <string name="neutro">Neutre</string>
+    <string name="_1_2">1/2</string>
+    <string name="_1_4">1/4</string>
+    <string name="inmune">Immune</string>
+    <string name="informacion">Informació</string>
+    <string name="estadisticas_base">Estadístiques Base</string>
+    <string name="forma_shiny">Forma Shiny</string>
+    <string name="debilidades">Debilitats</string>
+    <string name="cadena_evolutiva">Cadena Evolutiva</string>
+    <string name="formas_alternativas">Formes Alternatives</string>
+    <string name="editar">EDITAR</string>
+    <string name="borrar">ELIMINAR</string>
+    <string name="agregar_equipo">+ Afegir Equip</string>
+    <string name="guardar_equipo">Desar Equip</string>
+    <string name="nombre_del_equipo">Nom de l\'equip</string>
+    <string name="MSG_UusarioError">Error: El nom d\'usuari ha de ser menor a 16 caràcters</string>
+</resources>

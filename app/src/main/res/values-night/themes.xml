@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AppDex" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+    </style>
+    <style name="Caja">
+        <item name="android:background">@drawable/border_layout</item>
+        <item name="android:backgroundTint">@color/Dark</item>
+        <item name="android:foregroundTint">@color/Dark</item>
+        <item name="android:foregroundTintMode">multiply</item>
+    </style>
+    <style name="Type_Normal"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#7D807D</item><item name="android:foregroundTint">#7D807D</item></style>
+    <style name="Type_Fire"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#91540E</item><item name="android:foregroundTint">#91540E</item></style>
+    <style name="Type_Water"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#0E5D8F</item><item name="android:foregroundTint">#0E5D8F</item></style>
+    <style name="Type_Grass"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#0B6E0D</item><item name="android:foregroundTint">#0B6E0D</item></style>
+    <style name="Type_Electric"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#6D7101</item><item name="android:foregroundTint">#6D7101</item></style>
+    <style name="Type_Ice"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#138F94</item><item name="android:foregroundTint">#138F94</item></style>
+    <style name="Type_Fighting"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#941326</item><item name="android:foregroundTint">#941326</item></style>
+    <style name="Type_Poison"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#6B1394</item><item name="android:foregroundTint">#6B1394</item></style>
+    <style name="Type_Ground"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#3B1F17</item><item name="android:foregroundTint">#3B1F17</item></style>
+    <style name="Type_Flying"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#5C6775</item><item name="android:foregroundTint">#5C6775</item></style>
+    <style name="Type_Psychic"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#8A0D68</item><item name="android:foregroundTint">#8A0D68</item></style>
+    <style name="Type_Bug"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#67781D</item><item name="android:foregroundTint">#67781D</item></style>
+    <style name="Type_Rock"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#786D49</item><item name="android:foregroundTint">#786D49</item></style>
+    <style name="Type_Ghost"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#1A0321</item><item name="android:foregroundTint">#1A0321</item></style>
+    <style name="Type_Dragon"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#080363</item><item name="android:foregroundTint">#080363</item></style>
+    <style name="Type_Dark"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#1A1A1A</item><item name="android:foregroundTint">#1A1A1A</item></style>
+    <style name="Type_Steel"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#383838</item><item name="android:foregroundTint">#383838</item></style>
+    <style name="Type_Fairy"><item name="android:background">@drawable/border_layout</item><item name="android:backgroundTint">#966C95</item><item name="android:foregroundTint">#966C95</item></style>
+    <style name="Debilidades">
+        <item name="android:background">@drawable/border_layout</item>
+        <item name="android:backgroundTint">@color/Fire</item>
+    </style>
+    <style name="Icono">
+        <item name="android:tint">@color/Normal</item>
+    </style>
+</resources>

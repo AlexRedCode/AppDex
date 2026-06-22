@@ -1,0 +1,79 @@
+<resources>
+    <string name="app_name">AppDex</string>
+    <string name="pokedex_completa">Pokédex Completa</string>
+    <string name="kanto" translatable="false">Kanto</string>
+    <string name="johto" translatable="false">Johto</string>
+    <string name="hoenn" translatable="false">Hoenn</string>
+    <string name="sinnoh" translatable="false">Sinnoh</string>
+    <string name="teselia" translatable="false">Teselia</string>
+    <string name="kalos" translatable="false">Kalos</string>
+    <string-array name="generaciones_array">
+        <item>Completa</item>
+        <item>Kanto</item>
+        <item>Johto</item>
+        <item>Hoenn</item>
+        <item>Sinnoh</item>
+        <item>Teselia</item>
+        <item>Kalos</item>
+        <item>Alola</item>
+        <item>Galar</item>
+        <item>Paldea</item>
+    </string-array>
+    <string-array name="tipos_array">
+        <item>Todos</item>
+        <item>Normal</item>
+        <item>Volador</item>
+        <item>Lucha</item>
+        <item>Planta</item>
+        <item>Agua</item>
+        <item>Fuego</item>
+        <item>Roca</item>
+        <item>Tierra</item>
+        <item>Siniestro</item>
+        <item>Fantasma</item>
+        <item>Dragón</item>
+        <item>Psíquico</item>
+        <item>Bicho</item>
+        <item>Hielo</item>
+        <item>Eléctrico</item>
+        <item>Veneno</item>
+        <item>Acero</item>
+        <item>Hada</item>
+    </string-array>
+    <string name="ERR_EquipoSinNombre">El equipo necesita un nombre</string>
+    <string name="ERR_TituloExistente">Ya existe un equipo con ese nombre</string>
+    <string name="MSG_EquipoGuardado">"Equipo guardado: "</string>
+    <string name="GeneracionTxt">Generación:</string>
+    <string name="ReleaseTxt">"Primera aparición: "</string>
+    <string name="AlturaTxt">"Altura: "</string>
+    <string name="PesoTxt">"Peso: "</string>
+    <string name="GeneroTxt">"Genero: "</string>
+    <string name="RatingTxt">"Rango de captura: "</string>
+    <string name="ERR_SinPokemons">No se han encontrado Pokemons</string>
+    <string name="EquiposTxt">EQUIPOS</string>
+    <string name="usuario">Nombre Usuario</string>
+    <string name="MSG_UsuarioGuardado">Usuario guardado</string>
+    <string name="ImagenUsuario">Imagen Usuario</string>
+    <string name="txtSonido">Sonido</string>
+    <string name="txtVictorias">Victorias</string>
+    <string name="txtDerrotas">Derrotas</string>
+    <string name="CambiarTema">Cambiar Tema</string>
+    <string name="x4">X4</string>
+    <string name="x2">X2</string>
+    <string name="neutro">Neutro</string>
+    <string name="_1_2">1/2</string>
+    <string name="_1_4">1/4</string>
+    <string name="inmune">Inmune</string>
+    <string name="informacion">Información</string>
+    <string name="estadisticas_base">Estadísticas Base</string>
+    <string name="forma_shiny">Forma Shiny</string>
+    <string name="debilidades">Debilidades</string>
+    <string name="cadena_evolutiva">Cadena Evolutiva</string>
+    <string name="formas_alternativas">Formas Alternativas</string>
+    <string name="editar">EDITAR</string>
+    <string name="borrar">ELIMINAR</string>
+    <string name="agregar_equipo">+ Añadir Equipo</string>
+    <string name="guardar_equipo">Guardar Equipo</string>
+    <string name="nombre_del_equipo">Nombre del equipo</string>
+    <string name="MSG_UusarioError">Error: El nombre de usuario debe ser menor a 16 carácteres</string>
+</resources>

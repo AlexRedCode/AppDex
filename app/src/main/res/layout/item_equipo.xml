@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Caja"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <!-- Nombre del equipo -->
+    <TextView
+        android:id="@+id/tituloEquipo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:paddingBottom="8dp"
+        android:text="Nombre del Equipo"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <GridLayout
+        android:id="@+id/gridPokemons"
+        style="@style/Caja"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:alignmentMode="alignMargins"
+        android:columnCount="3"
+
+        android:gravity="center"
+        android:padding="8dp"
+        android:rowCount="2"
+        android:useDefaultMargins="true">
+
+
+        <include
+            android:id="@+id/slot1"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slot2"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slot3"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slot4"
+            style="@style/Caja"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slot5"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+        <include
+            android:id="@+id/slot6"
+            layout="@layout/item_equipo_slot"
+            android:layout_width="0dp"
+            android:layout_columnWeight="1" />
+
+
+    </GridLayout>
+
+    <!-- BOTONES -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="8dp">
+
+        <Button
+            android:id="@+id/btnEqEditar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/editar" />
+
+        <Button
+            android:id="@+id/btnEqBorrar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/borrar" />
+    </LinearLayout>
+
+</LinearLayout>
